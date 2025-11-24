@@ -1,0 +1,25 @@
+{
+  "fields": {
+    "project": {
+      "key": "{projectkey}",
+      "name": "{projectkey}"
+    },
+    "assignee": {
+      "name": "{jirausername}"
+    },
+    "customfield_33831": "{scope}",
+    "customfield_33780": "{sprint}",
+    "description": "{description}",
+    "issuetype": {
+      "name": "{issuetype}"
+    },
+    "parent": {
+      "key": "{storykey}"
+    },
+    "summary": "{description}",
+    "timetracking": {
+      "originalEstimate": "{originalEstimate}",
+      "remainingEstimate": "{remainingEstimate}"
+    }
+  }
+}
